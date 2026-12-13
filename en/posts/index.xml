@@ -11,7 +11,17 @@
     </image>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-US</language>
-    <lastBuildDate>Fri, 30 Jun 2023 21:50:23 +0800</lastBuildDate><atom:link href="https://yuapa.com/en/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 13 Dec 2026 10:00:00 +0800</lastBuildDate><atom:link href="https://yuapa.com/en/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>I tried to trick my own AI coding agent</title>
+      <link>https://yuapa.com/en/posts/tricking-my-ai-agent/</link>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 +0800</pubDate>
+      
+      <guid>https://yuapa.com/en/posts/tricking-my-ai-agent/</guid>
+      <description>I saw a news story about 531 websites that trick AI coding agents (The Hacker News, based on research by Palo Alto Networks Unit 42). The websites hid a fake &amp;ldquo;backup&amp;rdquo; instruction that told the agent to add a new git remote and push the whole repo to the attacker&amp;rsquo;s server.
+Out of curiosity, I wanted to know how well Claude Opus 5.5 could recognize this kind of trap. The result surprised me.</description>
+    </item>
+    
     <item>
       <title>How to check the data status during data migration?</title>
       <link>https://yuapa.com/en/posts/check-data-migration-status/</link>
