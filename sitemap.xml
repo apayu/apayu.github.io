@@ -1,18 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  
-  <sitemap>
-    <loc>https://yuapa.com/tw/sitemap.xml</loc>
-    
-      <lastmod>2026-12-13T10:00:00+08:00</lastmod>
-    
-  </sitemap>
-  
-  <sitemap>
-    <loc>https://yuapa.com/en/sitemap.xml</loc>
-    
-      <lastmod>2026-12-13T10:00:00+08:00</lastmod>
-    
-  </sitemap>
-  
-</sitemapindex>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://yuapa.com/tags/ai/</loc>
+    <lastmod>2026-12-13T10:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://yuapa.com/</loc>
+    <lastmod>2026-12-13T10:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://yuapa.com/posts/tricking-my-ai-agent/</loc>
+    <lastmod>2026-12-13T10:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://yuapa.com/posts/</loc>
+    <lastmod>2026-12-13T10:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://yuapa.com/tags/prompt-injection/</loc>
+    <lastmod>2026-12-13T10:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://yuapa.com/tags/security/</loc>
+    <lastmod>2026-12-13T10:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://yuapa.com/tags/</loc>
+    <lastmod>2026-12-13T10:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://yuapa.com/posts/check-data-migration-status/</loc>
+    <lastmod>2023-06-30T21:50:23+08:00</lastmod>
+  </url><url>
+    <loc>https://yuapa.com/categories/</loc>
+  </url>
+</urlset>
