@@ -11,13 +11,31 @@
     </image>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-US</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:00:00 +0800</lastBuildDate><atom:link href="https://yuapa.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 15 Dec 2026 20:00:00 +0800</lastBuildDate><atom:link href="https://yuapa.com/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>ai</title>
       <link>https://yuapa.com/tags/ai/</link>
-      <pubDate>Sun, 13 Dec 2026 10:00:00 +0800</pubDate>
+      <pubDate>Tue, 15 Dec 2026 20:00:00 +0800</pubDate>
       
       <guid>https://yuapa.com/tags/ai/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>mcp</title>
+      <link>https://yuapa.com/tags/mcp/</link>
+      <pubDate>Tue, 15 Dec 2026 20:00:00 +0800</pubDate>
+      
+      <guid>https://yuapa.com/tags/mcp/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>security</title>
+      <link>https://yuapa.com/tags/security/</link>
+      <pubDate>Tue, 15 Dec 2026 20:00:00 +0800</pubDate>
+      
+      <guid>https://yuapa.com/tags/security/</guid>
       <description></description>
     </item>
     
@@ -27,15 +45,6 @@
       <pubDate>Sun, 13 Dec 2026 10:00:00 +0800</pubDate>
       
       <guid>https://yuapa.com/tags/prompt-injection/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>security</title>
-      <link>https://yuapa.com/tags/security/</link>
-      <pubDate>Sun, 13 Dec 2026 10:00:00 +0800</pubDate>
-      
-      <guid>https://yuapa.com/tags/security/</guid>
       <description></description>
     </item>
     

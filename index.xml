@@ -11,7 +11,18 @@
     </image>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-US</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:00:00 +0800</lastBuildDate><atom:link href="https://yuapa.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 15 Dec 2026 20:00:00 +0800</lastBuildDate><atom:link href="https://yuapa.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI agents can ask, but only humans confirm</title>
+      <link>https://yuapa.com/posts/ai-agents-can-ask-humans-confirm/</link>
+      <pubDate>Tue, 15 Dec 2026 20:00:00 +0800</pubDate>
+      
+      <guid>https://yuapa.com/posts/ai-agents-can-ask-humans-confirm/</guid>
+      <description>In December, Muse launched in Taiwan, and a lot of people were talking about it on Threads. It made me wonder: if someone told Muse, &amp;ldquo;Book a grooming appointment for my dog next Saturday,&amp;rdquo; how would that work with FurBooker?
+FurBooker is a booking system for grooming salons. Salons use FurBooker to manage appointments, and pet owners can book through LINE, the most popular messaging app in Taiwan.
+So I built it.</description>
+    </item>
+    
     <item>
       <title>I tried to trick my own AI coding agent</title>
       <link>https://yuapa.com/posts/tricking-my-ai-agent/</link>
