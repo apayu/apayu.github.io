@@ -11,7 +11,17 @@
     </image>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-US</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:00:00 +0800</lastBuildDate><atom:link href="https://yuapa.com/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 30 Dec 2026 15:33:32 +0800</lastBuildDate><atom:link href="https://yuapa.com/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A leak-check tool, three arguments, and the word &#34;oracle&#34;</title>
+      <link>https://yuapa.com/posts/leak-check-tool-oracle/</link>
+      <pubDate>Wed, 30 Dec 2026 15:33:32 +0800</pubDate>
+      
+      <guid>https://yuapa.com/posts/leak-check-tool-oracle/</guid>
+      <description>This week, Taiwan&amp;rsquo;s Ministry of Digital Affairs said that household registration data of about 459,000 households may have been accessed through MyData, a government platform where people can download their own government records. On December 30, the ministry opened a website to check if your data was affected. You type your national ID number, your name, and your birthday, and it tells you the result.
+The check tool quickly became a hot topic on Threads.</description>
+    </item>
+    
     <item>
       <title>AI agents can ask, but only humans confirm</title>
       <link>https://yuapa.com/posts/ai-agents-can-ask-humans-confirm/</link>

@@ -2,25 +2,34 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://yuapa.com/posts/leak-check-tool-oracle/</loc>
+    <lastmod>2026-12-30T15:33:32+08:00</lastmod>
+  </url><url>
+    <loc>https://yuapa.com/</loc>
+    <lastmod>2026-12-30T15:33:32+08:00</lastmod>
+  </url><url>
+    <loc>https://yuapa.com/tags/design/</loc>
+    <lastmod>2026-12-30T15:33:32+08:00</lastmod>
+  </url><url>
+    <loc>https://yuapa.com/posts/</loc>
+    <lastmod>2026-12-30T15:33:32+08:00</lastmod>
+  </url><url>
+    <loc>https://yuapa.com/tags/privacy/</loc>
+    <lastmod>2026-12-30T15:33:32+08:00</lastmod>
+  </url><url>
+    <loc>https://yuapa.com/tags/security/</loc>
+    <lastmod>2026-12-30T15:33:32+08:00</lastmod>
+  </url><url>
+    <loc>https://yuapa.com/tags/</loc>
+    <lastmod>2026-12-30T15:33:32+08:00</lastmod>
+  </url><url>
     <loc>https://yuapa.com/tags/ai/</loc>
     <lastmod>2026-12-15T20:00:00+08:00</lastmod>
   </url><url>
     <loc>https://yuapa.com/posts/ai-agents-can-ask-humans-confirm/</loc>
     <lastmod>2026-12-15T20:00:00+08:00</lastmod>
   </url><url>
-    <loc>https://yuapa.com/</loc>
-    <lastmod>2026-12-15T20:00:00+08:00</lastmod>
-  </url><url>
     <loc>https://yuapa.com/tags/mcp/</loc>
-    <lastmod>2026-12-15T20:00:00+08:00</lastmod>
-  </url><url>
-    <loc>https://yuapa.com/posts/</loc>
-    <lastmod>2026-12-15T20:00:00+08:00</lastmod>
-  </url><url>
-    <loc>https://yuapa.com/tags/security/</loc>
-    <lastmod>2026-12-15T20:00:00+08:00</lastmod>
-  </url><url>
-    <loc>https://yuapa.com/tags/</loc>
     <lastmod>2026-12-15T20:00:00+08:00</lastmod>
   </url><url>
     <loc>https://yuapa.com/posts/tricking-my-ai-agent/</loc>
